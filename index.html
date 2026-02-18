@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Poornima | Pediatric Expert & Author</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF8F5;
+            --sage: #7A8B7A;
+            --deep-sage: #4A5D4A;
+            --warm-brown: #8B7355;
+            --charcoal: #2D2D2D;
+            --gold: #C9A962;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.7;
+        }
+        
+        .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(250, 248, 245, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+        
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--deep-sage);
+            text-decoration: none;
+            letter-spacing: 0.05em;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--charcoal);
+            font-size: 0.85rem;
+            font-weight: 400;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--sage);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding: 8rem 5% 4rem;
+            gap: 4rem;
+        }
+        
+        .hero-content h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            font-weight: 400;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--charcoal);
+        }
+        
+        .hero-content h1 em {
+            font-style: italic;
+            color: var(--sage);
+        }
+        
+        .hero-content .subtitle {
+            font-size: 1.1rem;
+            color: var(--warm-brown);
+            margin-bottom: 2rem;
+            font-weight: 300;
+            letter-spacing: 0.05em;
+        }
+        
+        .hero-content p {
+            font-size: 1rem;
+            color: #666;
+            max-width: 480px;
+            margin-bottom: 2.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--deep-sage);
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background: var(--sage);
+        }
+        
+        .hero-image {
+            position: relative;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 2px;
+            box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
+        }
+        
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 1px solid var(--sage);
+            border-radius: 2px;
+            z-index: -1;
+        }
+        
+        /* Stats */
+        .stats {
+            display: flex;
+            gap: 3rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e0ddd8;
+        }
+        
+        .stat h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            color: var(--sage);
+            font-weight: 400;
+        }
+        
+        .stat p {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--warm-brown);
+            margin: 0;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 8rem 5%;
+            background: white;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .section-header span {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--sage);
+        }
+        
+        .section-header h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            margin-top: 0.5rem;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .about-content p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+        
+        .credentials {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .credential {
+            text-align: center;
+        }
+        
+        .credential-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--cream);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .credential h4 {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--charcoal);
+            margin-bottom: 0.25rem;
+        }
+        
+        .credential p {
+            font-size: 0.85rem;
+            color: #888;
+            margin: 0;
+        }
+        
+        /* Book Section */
+        .book {
+            padding: 8rem 5%;
+            background: var(--cream);
+        }
+        
+        .book-grid {
+            display: grid;
+            grid-template-columns: 400px 1fr;
+            gap: 5rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            align-items: center;
+        }
+        
+        .book-cover {
+            position: relative;
+        }
+        
+        .book-cover img {
+            width: 100%;
+            box-shadow: 30px 30px 60px rgba(0,0,0,0.15);
+        }
+        
+        .book-info span {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--sage);
+        }
+        
+        .book-info h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin: 0.5rem 0 1rem;
+            line-height: 1.2;
+        }
+        
+        .book-info h2 em {
+            font-style: italic;
+            color: var(--warm-brown);
+        }
+        
+        .book-info .tagline {
+            font-size: 1.2rem;
+            color: var(--sage);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .book-info p {
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+        
+        .book-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+        
+        .book-features li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: #555;
+        }
+        
+        .book-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--sage);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 8rem 5%;
+            background: var(--deep-sage);
+            color: white;
+        }
+        
+        .testimonials .section-header span {
+            color: var(--gold);
+        }
+        
+        .testimonials .section-header h2 {
+            color: white;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .testimonial {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 2px;
+        }
+        
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        .testimonial-author span {
+            display: block;
+            font-weight: 300;
+            opacity: 0.7;
+            margin-top: 0.25rem;
+        }
+        
+        /* Contact */
+        .contact {
+            padding: 8rem 5%;
+            background: white;
+            text-align: center;
+        }
+        
+        .contact h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+        }
+        
+        .contact p {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        .contact-email {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--sage);
+            text-decoration: none;
+        }
+        
+        .contact-email:hover {
+            color: var(--deep-sage);
+        }
+        
+        /* Footer */
+        footer {
+            padding: 3rem 5%;
+            background: var(--charcoal);
+            color: white;
+            text-align: center;
+        }
+        
+        footer p {
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-content p {
+                margin: 0 auto 2rem;
+            }
+            
+            .stats {
+                justify-content: center;
+            }
+            
+            .hero-image {
+                order: -1;
+            }
+            
+            .hero-image img {
+                max-width: 350px;
+                margin: 0 auto;
+                display: block;
+            }
+            
+            .book-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .book-cover img {
+                max-width: 300px;
+                margin: 0 auto;
+            }
+            
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#" class="logo">Dr. Poornima</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#book">The Book</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">Pediatric Expert & Bestselling Author</p>
+            <h1>Raising children with <em>wisdom</em> and <em>heart</em></h1>
+            <p>With over 50 years of experience in pediatric care and adolescent development, Dr. Poornima has helped thousands of families navigate the beautiful complexity of raising children.</p>
+            <a href="#book" class="btn">Discover the Book</a>
+            
+            <div class="stats">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Years of Practice</p>
+                </div>
+                <div class="stat">
+                    <h3>10K+</h3>
+                    <p>Families Helped</p>
+                </div>
+                <div class="stat">
+                    <h3>15+</h3>
+                    <p>Awards Received</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="poornima.jpeg" alt="Dr. Poornima">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="section-header">
+            <span>Her Story</span>
+            <h2>A Life Dedicated to Children</h2>
+        </div>
+        <div class="about-content">
+            <p>Dr. Poornima began her journey in pediatric medicine over five decades ago, driven by a deep belief that every child deserves compassionate, informed care. Throughout her distinguished career, she has witnessed the evolution of child development science and has been at the forefront of integrating modern research with timeless parenting wisdom.</p>
+            <p>Her approach combines clinical expertise with genuine warmth, recognizing that behind every diagnosis is a family seeking guidance, reassurance, and hope. Today, she shares her accumulated wisdom through her writing, speaking engagements, and continued advocacy for child welfare.</p>
+            
+            <div class="credentials">
+                <div class="credential">
+                    <div class="credential-icon">🎓</div>
+                    <h4>Board Certified</h4>
+                    <p>Pediatric Medicine</p>
+                </div>
+                <div class="credential">
+                    <div class="credential-icon">📚</div>
+                    <h4>Published Author</h4>
+                    <p>Multiple Works</p>
+                </div>
+                <div class="credential">
+                    <div class="credential-icon">🏆</div>
+                    <h4>Lifetime Achievement</h4>
+                    <p>Excellence in Care</p>
+                </div>
+                <div class="credential">
+                    <div class="credential-icon">💝</div>
+                    <h4>Advocate</h4>
+                    <p>Child Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="book" id="book">
+        <div class="book-grid">
+            <div class="book-cover">
+                <img src="book-cover.svg" alt="The Heart of Parenting book cover">
+            </div>
+            <div class="book-info">
+                <span>The Bestseller</span>
+                <h2>The Heart of <em>Parenting</em></h2>
+                <p class="tagline">A Pediatrician's Guide to Raising Resilient, Confident Children</p>
+                <p>Drawing from 50 years of clinical practice and thousands of conversations with families, Dr. Poornima distills her wisdom into a compassionate, practical guide for modern parents.</p>
+                <p>This isn't another parenting rulebook. It's an invitation to understand your child more deeply, to trust your instincts, and to build a relationship that will flourish for a lifetime.</p>
+                
+                <ul class="book-features">
+                    <li>Understanding developmental stages from infancy through adolescence</li>
+                    <li>Building emotional intelligence and resilience</li>
+                    <li>Navigating the challenges of the digital age</li>
+                    <li>Creating connection through everyday moments</li>
+                    <li>When to worry and when to trust the process</li>
+                </ul>
+                
+                <a href="#" class="btn">Order Your Copy</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <span>What Parents Say</span>
+            <h2>Reviews from Families</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <p>"Dr. Poornima's book arrived at exactly the right moment for our family. Her wisdom about adolescent development helped us reconnect with our teenage daughter during a difficult time."</p>
+                <div class="testimonial-author">
+                    Sarah M.
+                    <span>Mother of three, Chicago</span>
+                </div>
+            </div>
+            <div class="testimonial">
+                <p>"After 20 years as a pediatric nurse, I thought I knew everything about child development. This book humbled me and taught me so much more about the emotional side of growing up."</p>
+                <div class="testimonial-author">
+                    Jennifer T., RN
+                    <span>Pediatric Healthcare Professional</span>
+                </div>
+            </div>
+            <div class="testimonial">
+                <p>"Finally, a parenting book that doesn't make you feel inadequate. Dr. Poornima writes with such warmth and understanding. It's like having a wise grandmother in your corner."</p>
+                <div class="testimonial-author">
+                    David & Lisa K.
+                    <span>First-time Parents, Austin</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Let's Connect</h2>
+        <p>For speaking engagements, media inquiries, or just to say hello</p>
+        <a href="mailto:hello@drpoornima.com" class="contact-email">hello@drpoornima.com</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Dr. Poornima. All rights reserved. | Website crafted with care</p>
+    </footer>
+</body>
+</html>

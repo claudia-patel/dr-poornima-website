@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A5D4A"/>
+      <stop offset="100%" style="stop-color:#3A4A3A"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D4AF37"/>
+      <stop offset="50%" style="stop-color:#F4CF67"/>
+      <stop offset="100%" style="stop-color:#D4AF37"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Book cover background -->
+  <rect width="400" height="600" fill="url(#coverGrad)"/>
+  
+  <!-- Subtle texture pattern -->
+  <rect width="400" height="600" fill="url(#coverGrad)" opacity="0.9"/>
+  
+  <!-- Decorative border -->
+  <rect x="20" y="20" width="360" height="560" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
+  <rect x="30" y="30" width="340" height="540" fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Top decorative element -->
+  <line x1="100" y1="80" x2="300" y2="80" stroke="url(#goldGrad)" stroke-width="1"/>
+  <circle cx="200" cy="80" r="4" fill="#D4AF37"/>
+  <line x1="100" y1="80" x2="110" y2="70" stroke="url(#goldGrad)" stroke-width="1"/>
+  <line x1="100" y1="80" x2="110" y2="90" stroke="url(#goldGrad)" stroke-width="1"/>
+  <line x1="300" y1="80" x2="290" y2="70" stroke="url(#goldGrad)" stroke-width="1"/>
+  <line x1="300" y1="80" x2="290" y2="90" stroke="url(#goldGrad)" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="200" y="180" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#C9A962" letter-spacing="8" text-transform="uppercase">THE</text>
+  
+  <text x="200" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="48" fill="#FFFFFF" font-weight="400">Heart</text>
+  
+  <text x="200" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#C9A962" letter-spacing="4">OF</text>
+  
+  <text x="200" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#FFFFFF" font-style="italic">Parenting</text>
+  
+  <!-- Subtitle divider -->
+  <line x1="120" y1="390" x2="280" y2="390" stroke="url(#goldGrad)" stroke-width="0.5"/>
+  
+  <!-- Subtitle -->
+  <text x="200" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#B8C4B8" letter-spacing="1">A PEDIATRICIAN'S GUIDE TO RAISING</text>
+  <text x="200" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#B8C4B8" letter-spacing="1">RESILIENT, CONFIDENT CHILDREN</text>
+  
+  <!-- Bottom decorative element -->
+  <line x1="100" y1="490" x2="300" y2="490" stroke="url(#goldGrad)" stroke-width="1"/>
+  
+  <!-- Author name -->
+  <text x="200" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#FFFFFF" letter-spacing="3">DR. POORNIMA</text>
+  
+  <!-- Bestseller badge suggestion -->
+  <text x="200" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#C9A962" letter-spacing="2">50 YEARS OF WISDOM</text>
+  
+  <!-- Spine shadow effect -->
+  <rect x="0" y="0" width="15" height="600" fill="rgba(0,0,0,0.3)"/>
+</svg>
